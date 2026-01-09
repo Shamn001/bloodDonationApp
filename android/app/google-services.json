@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "505509212354",
+    "project_id": "bloodapp-9df29",
+    "storage_bucket": "bloodapp-9df29.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:505509212354:android:2f9eb9266325620e3bcb5b",
+        "android_client_info": {
+          "package_name": "com.example.blood"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnDE_1JwYBv7PH5Xv7qVfqsQLHY-VYRcI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
